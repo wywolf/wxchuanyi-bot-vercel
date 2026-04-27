@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { sendTomorrowDressGuide } from "@/lib/sendTomorrowDressGuide";
+import { sendTomorrowDressGuide } from "@/lib/wxchuanyi";
 
 export const runtime = "nodejs";
 
